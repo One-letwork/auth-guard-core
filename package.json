@@ -1,0 +1,42 @@
+{
+  "name": "auth-guard-core",
+  "version": "1.0.0",
+  "description": "Enterprise-grade authentication & authorization system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "keywords": [
+    "auth",
+    "authentication",
+    "authorization",
+    "jwt",
+    "oauth",
+    "rbac",
+    "security",
+    "mfa"
+  ],
+  "author": "Auth Team",
+  "license": "MIT",
+  "files": [
+    "src/",
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "speakeasy": "^2.0.0",
+    "qrcode": "^1.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jsonwebtoken": "^9.0.0",
+    "@types/bcryptjs": "^2.4.2",
+    "typescript": "^5.0.0"
+  }
+}
